@@ -1,0 +1,9 @@
+project: savantenvs/LightGBM
+target: train-matrix
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/train-matrix/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_train_matrix
+    libfuzzer: true
+    timeout: 10

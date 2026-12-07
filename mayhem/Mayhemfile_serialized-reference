@@ -1,0 +1,9 @@
+project: savantenvs/LightGBM
+target: serialized-reference
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/serialized-reference/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_serialized_reference
+    libfuzzer: true
+    timeout: 10

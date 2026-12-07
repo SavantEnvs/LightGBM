@@ -1,0 +1,9 @@
+project: savantenvs/LightGBM
+target: dataset-binary
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dataset-binary/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dataset_binary
+    libfuzzer: true
+    timeout: 10

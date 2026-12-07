@@ -1,0 +1,1 @@
+objective=quantile alpha=0.9 extra_trees=true path_smooth=1 min_sum_hessian_in_leaf=0 forcedbins=x

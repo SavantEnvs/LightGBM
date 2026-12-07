@@ -1,0 +1,1 @@
+boosting=dart objective=regression lambda_l1=0.5 feature_fraction=0.8 bagging_freq=1 bagging_fraction=0.7

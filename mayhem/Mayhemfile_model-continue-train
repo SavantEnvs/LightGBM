@@ -1,0 +1,9 @@
+project: savantenvs/LightGBM
+target: model-continue-train
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/model-continue-train/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_model_continue_train
+    libfuzzer: true
+    timeout: 10

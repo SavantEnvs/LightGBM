@@ -1,0 +1,1 @@
+objective=binary monotone_constraints=1,-1,0,0 monotone_constraints_method=advanced linear_tree=true

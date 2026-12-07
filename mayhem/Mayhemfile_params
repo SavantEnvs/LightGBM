@@ -1,0 +1,9 @@
+project: savantenvs/LightGBM
+target: params
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/params/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_params
+    libfuzzer: true
+    timeout: 10
